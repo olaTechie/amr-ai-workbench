@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-surface text-[#111] antialiased;
+  font-family: "Inter", "Calibri", system-ui, sans-serif;
+}
