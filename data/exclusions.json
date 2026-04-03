@@ -1,0 +1,22 @@
+[
+  {"study_id":2,"reason":"Cancer drug resistance"},
+  {"study_id":12,"reason":"SARS-CoV-2 viral"},
+  {"study_id":30,"reason":"Narrative review (not original)"},
+  {"study_id":31,"reason":"Synthetic data only"},
+  {"study_id":38,"reason":"HIV viral"},
+  {"study_id":40,"reason":"SARS-CoV-2 viral"},
+  {"study_id":180,"reason":"Phage lifecycle (user decision)"},
+  {"study_id":188,"reason":"RETRACTED (Hindawi 2023)"},
+  {"study_id":190,"reason":"HIV viral"},
+  {"study_id":207,"reason":"No AI/ML method"},
+  {"study_id":213,"reason":"HIV viral"},
+  {"study_id":223,"reason":"Wrong file (ZIP cancer papers)"},
+  {"study_id":231,"reason":"HIV viral"},
+  {"study_id":237,"reason":"HIV viral"},
+  {"study_id":240,"reason":"HIV viral"},
+  {"study_id":242,"reason":"HIV viral"},
+  {"study_id":245,"reason":"HIV viral"},
+  {"study_id":252,"reason":"HIV viral"},
+  {"study_id":275,"reason":"HIV viral"},
+  {"study_id":276,"reason":"HIV viral"}
+]
